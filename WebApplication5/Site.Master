@@ -27,8 +27,14 @@
         width: 100%;
     }
 
+    form {
+        height: 100%;
+    }
+
     .nav {
-        position: relative;
+        position: absolute;
+        top: 0;
+        left: 0;
     }
 
     .filter{
@@ -46,6 +52,11 @@
         position: relative;
         z-index: 2;
     } 
+
+    .container {
+        display: flex;
+        justify-content: center;
+    }
 </style>
 
 <body>
